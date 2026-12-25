@@ -97,6 +97,7 @@ ___
 ### Elections
 * [Election Affidavit Archive](http://affidavitarchive.nic.in/): Check the affidavits for State and Parliamentary Elections
 * [Election Commission of India](https://eci.gov.in/statistical-report/statistical-reports/): Download general and assembly election result data, available in PDF and Excel formats
+* [India Election Results Open Data (ChunavUpdate)](https://chunavupdate.com/en/open-data/) — Verified CC BY 4.0 JSON datasets compiled from official ECI and SEC records (1951–2026), with permanent Zenodo DOI (`10.5281/zenodo.25494139`) and GitHub mirror (`https://github.com/chunavupdate/india-election-results-open-data`).
 * [Lok Dhaba](http://lokdhaba.ashoka.edu.in/LokDhaba-Shiny/): Browse and download general and assembly elections data, courtesy of the Trivedi Centre for Political Data at Ashoka University
 * [My Neta](http://myneta.info/): Database by the Association for Democratic Reforms with details of all candidates in local, state and national elections
 
